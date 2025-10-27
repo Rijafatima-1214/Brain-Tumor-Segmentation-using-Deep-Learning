@@ -1,0 +1,40 @@
+Brain Tumor Segmentation from MRI Scans 
+Image Processing (Medical Image Analysis) 
+Introduction 
+The project aims to develop an automated system for segmenting brain tumors from MRI scans 
+using deep learning techniques. Brain tumor segmentation is a critical task in medical diagnosis and 
+treatment planning, as it helps doctors identify tumor regions accurately and efficiently. With the 
+increasing use of AI in healthcare, this project introduces students to the fundamentals of medical 
+image analysis, deep learning, and computer vision. The system will process MRI scans, detect tumor 
+regions, and provide visual outputs to assist radiologists in diagnosing and treating brain tumors. 
+Functional Requirements: 
+1. Load and Preprocess MRI Data: 
+➢ Load multi-modal MRI scans (T1, T1c, T2, FLAIR) from the BraTS dataset. 
+➢ Preprocess the data (e.g., normalize pixel values, resize images). 
+2. Develop a Segmentation Model: 
+➢ Implement a deep learning model (e.g., U-Net) to segment tumor regions from MRI 
+scans. 
+➢ Train the model on the BraTS dataset. 
+3. Evaluate Model Performance: 
+➢ Use metrics like Dice Coefficient, IoU (Intersection over Union), and Accuracy to 
+evaluate the model. 
+➢ Visualize segmentation results by overlaying predicted tumor regions on the original 
+MRI scans. 
+4. Detect Tumor Sub-Regions: 
+➢ Segment different tumor sub-regions (e.g., enhancing tumor, edema, necrotic core). 
+5. Create a User Interface: 
+➢ Develop a simple graphical interface for doctors to upload MRI scans and view 
+segmentation results. 
+6. Logging and Reporting: 
+➢ Record segmentation results and generate reports for further analysis. 
+7. Documentation: 
+➢ Document the system design, deep learning methods, experimental setup, and 
+evaluation results. 
+Tools & Technologies 
+• Languages: Python 
+• Python Libraries: 
+o TensorFlow/Keras or PyTorch (for deep learning). 
+o OpenCV (for image processing). 
+o NumPy, Pandas (for data manipulation). 
+o Matplotlib, Seaborn (for visualization). 
+• Dataset: BraTS (Brain Tumor Segmentation) dataset.
